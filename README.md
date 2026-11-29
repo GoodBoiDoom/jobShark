@@ -1,6 +1,6 @@
 # JobShark
 
-AI-powered internship discovery & application agent. Built with Python, Tavily, Playwright, and Obsidian.
+Agentic internship discovery & application tool. Built with Python, Tavily[Api for Search], Playwright, and Obsidian[for storage].
 
 ## Quick Start
 
